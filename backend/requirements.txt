@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pydantic-settings
+email-validator
+langgraph
+langchain-core
+langchain-groq
+python-dotenv
+dateparser
